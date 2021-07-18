@@ -93,7 +93,7 @@ This will create a container with the current state of your repository. The data
 </code></pre>
 <p>The Dockerfile exposes a <code>VOLUME</code> at <code>/Serpico/db</code> to allow mounting an
 external database through <code>docker-compose</code> or <code>docker run -v</code>.</p>
-## Running with docker run
+<h2>Running with docker run></h2>
 <pre><code># Create a new container called "serpico" and run it in the foreground
 docker run --name serpico -p 8443:8443 -v"$(pwd)":/Serpico/db -it serpico
 

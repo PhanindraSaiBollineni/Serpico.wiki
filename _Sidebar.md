@@ -4,7 +4,7 @@
 <ul>
 <li>Installation
 <ul>
-<li><a href="https://github.com/SerpicoProject/Serpico/wiki/Running-Serpico-From-Docker">Docker</a></li>
+<li><a href="https://github.com/PhanindraSaiBollineni/Serpico/wiki/Docker">Docker</a></li>
 <li><a href="https://github.com/SerpicoProject/Serpico/wiki/Windows-Installation">Windows Installation</a></li>
 <li><a href="https://github.com/SerpicoProject/Serpico/wiki/Developer-Build">Developer Build</a></li>
 </ul>

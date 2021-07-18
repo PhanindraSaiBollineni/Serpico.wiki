@@ -97,10 +97,10 @@ external database through <code>docker-compose</code> or <code>docker run -v</co
 <pre><code># Create a new container called "serpico" and run it in the foreground
 docker run --name serpico -p 8443:8443 -v"$(pwd)":/Serpico/db -it serpico
 
-# Stop the container when you no longer need it
+Stop the container when you no longer need it
 docker stop serpico
 
-# Start it again when you need it. It will keep its state.
+Start it again when you need it. It will keep its state.
 docker start serpico
 </code></pre>
 This will store the database locally at $PWD/master.db Please note that the path to the database on the host must be absolute.
